@@ -1,0 +1,295 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.card {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.header {
+  color: #312e81;
+  margin-bottom: 1.5rem;
+}
+
+.infoBox {
+  background: linear-gradient(to right, #eef2ff, #faf5ff);
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid #c7d2fe;
+}
+
+.infoContent {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.infoIcon {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: #4f46e5;
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+}
+
+.infoTitle {
+  color: #312e81;
+  margin-bottom: 0.5rem;
+}
+
+.infoText {
+  color: #374151;
+}
+
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sectionTitle {
+  color: #111827;
+}
+
+.sliderGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sliderHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sliderLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sliderIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.sliderValue {
+  color: #312e81;
+}
+
+.slider {
+  width: 100%;
+  height: 0.5rem;
+  background-color: #e5e7eb;
+  border-radius: 0.5rem;
+  appearance: none;
+  cursor: pointer;
+}
+
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background: currentColor;
+  cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  background: currentColor;
+  cursor: pointer;
+  border: none;
+}
+
+.sliderPurple {
+  accent-color: #9333ea;
+}
+
+.sliderBlue {
+  accent-color: #2563eb;
+}
+
+.sliderGray {
+  accent-color: #4b5563;
+}
+
+.sliderGreen {
+  accent-color: #16a34a;
+}
+
+.sliderDescription {
+  color: #4b5563;
+}
+
+.resetButton {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background-color: #f3f4f6;
+  color: #374151;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.resetButton:hover {
+  background-color: #e5e7eb;
+}
+
+.resultCard {
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  border-width: 2px;
+}
+
+.resultHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.resultLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.resultIcon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.resultValue {
+  font-size: 1.875rem;
+}
+
+.resultChange {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #374151;
+}
+
+.resultChangeIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.resultImpact {
+  margin-top: 0.5rem;
+}
+
+.temperatureCard {
+  background: linear-gradient(to bottom right, #fee2e2, #fed7aa);
+  border-color: #fca5a5;
+}
+
+.airQualityCard {
+  background: linear-gradient(to bottom right, #d1fae5, #a7f3d0);
+  border-color: #6ee7b7;
+}
+
+.rainCard {
+  background: linear-gradient(to bottom right, #dbeafe, #cffafe);
+  border-color: #93c5fd;
+}
+
+.windCard {
+  background: linear-gradient(to bottom right, #cffafe, #e0f2fe);
+  border-color: #67e8f9;
+}
+
+.analysisHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.analysisIcon {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: #ea580c;
+}
+
+.analysisTitle {
+  color: #312e81;
+}
+
+.analysisContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.analysisItem {
+  padding: 1rem;
+  background: linear-gradient(to right, #fff7ed, #fef3c7);
+  border-radius: 0.5rem;
+  border: 1px solid #fed7aa;
+}
+
+.analysisText {
+  color: #374151;
+}
+
+.bottomGrid {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+@media (min-width: 768px) {
+  .bottomGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.infoCard {
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid;
+}
+
+.correlationsCard {
+  background: linear-gradient(to bottom right, #eef2ff, #faf5ff);
+  border-color: #c7d2fe;
+}
+
+.recommendationsCard {
+  background: linear-gradient(to bottom right, #d1fae5, #a7f3d0);
+  border-color: #6ee7b7;
+}
+
+.infoCardTitle {
+  margin-bottom: 0.75rem;
+}
+
+.infoCardList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: #374151;
+}

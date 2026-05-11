@@ -1,0 +1,187 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.card {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.header {
+  color: #312e81;
+  margin-bottom: 1.5rem;
+}
+
+.chartSection {
+  margin-bottom: 2rem;
+}
+
+.chartTitle {
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.eventsHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.eventsIcon {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: #ea580c;
+}
+
+.eventsTitle {
+  color: #312e81;
+}
+
+.eventsGrid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .eventsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.eventCard {
+  border-width: 2px;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+}
+
+.eventHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+
+.eventTitleSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.eventTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.eventEmoji {
+  font-size: 1.5rem;
+}
+
+.eventName {
+  color: #111827;
+}
+
+.eventDate {
+  color: #4b5563;
+}
+
+.eventTemp {
+  padding: 0.25rem 0.75rem;
+  background: white;
+  border-radius: 0.5rem;
+  border-width: 1px;
+}
+
+.eventTempText {
+  color: #111827;
+}
+
+.eventReason {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: white;
+  border-radius: 0.5rem;
+}
+
+.eventReasonIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #4f46e5;
+  margin-top: 0.125rem;
+  flex-shrink: 0;
+}
+
+.eventReasonText {
+  color: #374151;
+}
+
+.observationsTitle {
+  color: #312e81;
+  margin-bottom: 1rem;
+}
+
+.statsGrid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .statsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.statCard {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border-width: 1px;
+}
+
+.statLabel {
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.statDate {
+  color: #4b5563;
+}
+
+.heatStat {
+  background: linear-gradient(to bottom right, #fee2e2, #fed7aa);
+  border-color: #fca5a5;
+}
+
+.heatValue {
+  color: #dc2626;
+}
+
+.rainStat {
+  background: linear-gradient(to bottom right, #dbeafe, #cffafe);
+  border-color: #93c5fd;
+}
+
+.rainValue {
+  color: #2563eb;
+}
+
+.pollutionStat {
+  background: linear-gradient(to bottom right, #fae8ff, #fbcfe8);
+  border-color: #d8b4fe;
+}
+
+.pollutionValue {
+  color: #9333ea;
+}

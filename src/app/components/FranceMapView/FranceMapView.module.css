@@ -1,0 +1,391 @@
+.card {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  color: #312e81;
+}
+
+.dateSelector {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.calendarIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #4f46e5;
+}
+
+.dateInput {
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  background: white;
+  outline: none;
+}
+
+.dateInput:focus {
+  ring: 2px;
+  ring-color: #4f46e5;
+}
+
+.buttonGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.dataButton {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.dataButton:not(.active) {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+.dataButton:not(.active):hover {
+  background-color: #e5e7eb;
+}
+
+.dataButton.active {
+  color: white;
+}
+
+.temperatureButton {
+  background-color: #ef4444;
+}
+
+.pollutionButton {
+  background-color: #a855f7;
+}
+
+.windButton {
+  background-color: #06b6d4;
+}
+
+.rainButton {
+  background-color: #3b82f6;
+}
+
+.buttonIcon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.mapContainer {
+  background: linear-gradient(to bottom right, #dbeafe, #eef2ff);
+  border-radius: 0.5rem;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.svgWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 32rem;
+  margin: 0 auto;
+  aspect-ratio: 3/4;
+}
+
+.svg {
+  width: 100%;
+  height: 100%;
+}
+
+.cityMarker {
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.cityMarker:hover {
+  opacity: 0.8;
+}
+
+.cityName {
+  font-size: 4px;
+  fill: #111827;
+  pointer-events: none;
+}
+
+.cityValue {
+  font-size: 3.5px;
+  pointer-events: none;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  padding: 2rem;
+  max-width: 28rem;
+  width: 100%;
+  margin: 0 1rem;
+}
+
+.modalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.modalTitle {
+  color: #312e81;
+}
+
+.closeButton {
+  padding: 0.5rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  border-radius: 0.5rem;
+}
+
+.closeButton:hover {
+  background-color: #f3f4f6;
+}
+
+.closeIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #6b7280;
+}
+
+.modalDescription {
+  color: #374151;
+  margin-bottom: 1.5rem;
+}
+
+.cityHighlight {
+  color: #4f46e5;
+}
+
+.modalButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.modalButton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  color: white;
+  border-radius: 0.5rem;
+  transition: all 0.2s;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border: none;
+  cursor: pointer;
+}
+
+.modalButton:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.predictionButton {
+  background: linear-gradient(to right, #6366f1, #a855f7);
+}
+
+.predictionButton:hover {
+  background: linear-gradient(to right, #4f46e5, #9333ea);
+}
+
+.graphicsButton {
+  background: linear-gradient(to right, #3b82f6, #06b6d4);
+}
+
+.graphicsButton:hover {
+  background: linear-gradient(to right, #2563eb, #0891b2);
+}
+
+.modalButtonContent {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.modalButtonIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.modalButtonText {
+  text-align: left;
+}
+
+.modalButtonTitle {
+  display: block;
+}
+
+.modalButtonSubtitle {
+  font-size: 0.875rem;
+}
+
+.predictionSubtitle {
+  color: #e0e7ff;
+}
+
+.graphicsSubtitle {
+  color: #dbeafe;
+}
+
+.modalButtonArrow {
+  font-size: 1.5rem;
+}
+
+.cancelButton {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #f3f4f6;
+  color: #374151;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.cancelButton:hover {
+  background-color: #e5e7eb;
+}
+
+.citiesGrid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .citiesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .citiesGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.cityCard {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border-width: 2px;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.cityCard:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.cityCardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cityCardName {
+  color: #111827;
+}
+
+.cityCardValue {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  color: white;
+}
+
+.cityCardLabel {
+  margin-top: 0.5rem;
+  color: #4b5563;
+}
+
+.legend {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: linear-gradient(to right, #eef2ff, #faf5ff);
+  border-radius: 0.5rem;
+  border: 1px solid #c7d2fe;
+}
+
+.legendTitle {
+  color: #312e81;
+  margin-bottom: 0.75rem;
+}
+
+.legendGrid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .legendGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legendColor {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 9999px;
+}
+
+.legendLabel {
+  color: #374151;
+}
+
+.tip {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background-color: #dbeafe;
+  border-radius: 0.5rem;
+  border: 1px solid #93c5fd;
+}
+
+.tipText {
+  color: #374151;
+}
+
+.tipHighlight {
+  color: #312e81;
+}
